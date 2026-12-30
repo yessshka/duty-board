@@ -1,0 +1,17 @@
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+reports/
+report_*.txt
+shift_*.md
+vacation_*.md
+.test-tmp/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+backups/
+duty_hub.py
+* - копия.py
+*.back
